@@ -1,0 +1,73 @@
+# EnderGames Configuration
+
+# Game Settings
+game:
+  min-players: 2
+  max-players: 24
+  countdown-seconds: 30
+  grace-period-seconds: 15
+  game-duration-minutes: 30
+  border-shrink-enabled: true
+  border-shrink-start-minutes: 10
+  border-final-size: 50
+
+# Ender Features
+ender-features:
+  enderpearl-cooldown-seconds: 3
+  enderpearl-damage: 0
+  teleport-ability-enabled: true
+  teleport-cooldown-seconds: 60
+  ender-chest-spawns: true
+  dragon-egg-powerup: true
+
+# Supply Chests
+supply-chests:
+  enabled: true
+  refill-interval-minutes: 5
+  tier1-percentage: 60
+  tier2-percentage: 30
+  tier3-percentage: 10
+
+# Combat Settings
+combat:
+  friendly-fire: false
+  keep-inventory: false
+  natural-regeneration: false
+  hunger-depletion: true
+  fall-damage: true
+
+# Rewards
+rewards:
+  winner-commands:
+    - "give {player} diamond 64"
+    - "give {player} emerald 32"
+  participation-commands:
+    - "give {player} iron_ingot 16"
+
+# Messages
+messages:
+  prefix: "&5[&dEnderGames&5]&r "
+  game-starting: "&aGame starting in {seconds} seconds!"
+  game-started: "&aThe EnderGames have begun! Grace period: {grace} seconds"
+  grace-ended: "&cGrace period ended! PvP is now enabled!"
+  player-eliminated: "&c{player} has been eliminated! &7({remaining} remaining)"
+  winner-announced: "&6&l{player} has won the EnderGames!"
+  chest-refilled: "&eSupply chests have been refilled!"
+  border-shrinking: "&cThe border is shrinking to {size} blocks!"
+  joined-game: "&aYou joined the game! &7({current}/{max})"
+  left-game: "&cYou left the game!"
+  game-full: "&cThe game is full!"
+  already-in-game: "&cYou are already in a game!"
+  not-in-game: "&cYou are not in a game!"
+
+# Scoreboard
+scoreboard:
+  title: "&5&lENDER GAMES"
+  lines:
+    - "&7&m---------------"
+    - "&dPlayers: &f{alive}/{total}"
+    - "&dState: &f{state}"
+    - "&dKills: &f{kills}"
+    - ""
+    - "&dTime: &f{time}"
+    - "&7&m---------------"

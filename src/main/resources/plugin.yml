@@ -1,0 +1,29 @@
+name: EnderGames
+version: 1.0.0
+main: com.endergames.plugin.EnderGames
+api-version: '1.21'
+author: EnderGames Team
+description: Next Level Minecraft EnderGames Plugin
+
+commands:
+  endergames:
+    description: Main EnderGames command
+    aliases: [eg, endgame]
+    usage: /endergames <subcommand>
+
+permissions:
+  endergames.admin:
+    description: Access to all admin commands
+    default: op
+  endergames.join:
+    description: Join games
+    default: true
+  endergames.leave:
+    description: Leave games
+    default: true
+  endergames.setup:
+    description: Setup arenas
+    default: op
+  endergames.manage:
+    description: Manage games
+    default: op
